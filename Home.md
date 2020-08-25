@@ -33,6 +33,10 @@
 
 2. Sniffles
 
+## Variant calling metrics
+
+1. rtg vcfstats
+
 ## Workflow language
 
 1. Snakemake
