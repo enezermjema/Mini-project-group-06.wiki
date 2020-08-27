@@ -10,8 +10,6 @@
 
 1. nanoQC
 
-2. QUAST
-
 ## Trimming and removal of adapters
 
 1. Porechop  version 0.2.4
@@ -41,4 +39,21 @@
 
 1. Snakemake
 
+## Installation commands
+
+```
+conda install python=3.6
+conda config --add channels bioconda
+conda config --add channels defaults
+conda config --add channels conda-forge
+conda install -y -c bioconda nanoqc
+conda install -y -c bioconda porechop
+conda install -y -c bioconda samtools
+conda install -y -c bioconda minimap2
+conda install -y -c bioconda ngmlr
+conda install -y -c bioconda freebayes
+conda install -y -c bioconda sniffles
+conda install -y -c bioconda snakemake
+conda install -y -c bioconda rtg-tools
+```
 
